@@ -97,6 +97,8 @@ by Wen-mei W. Hwu (Feb 2026)](https://www.amazon.com/Programming-Massively-Paral
 
 ***
 
+#### Vision Language Models
+* [Vision Language Models by Merve Noyan, Andrés Marafioti, Miquel Farré, Orr Zohar - June 2026](https://www.amazon.com/Vision-Language-Models-Building-Hugging/dp/B0GC53W7FT/ref=sr_1_1?crid=YHZRLRZXX245&dib=eyJ2IjoiMSJ9.GwObnWhrU31Vh7p1f-BbVIG4maeGMPcsO4JDFHcktOycO-Iew1N_Fyl50Ypxjx6hozaUiOssoAtMp90Ro3YjUmg-XMHfHIx2lvHn32_XOrCg1E88ScBLLLIGvxCbW_kJC0q34oG4z_UdY-QBix12rzliPVBs4P88IutcQ8Fw3bgi5O3o_bmRuewVMJbDRRFfil1R9CwI6jK4uCJMuOeeU7yrb1skb-YhciqONuc0He4.urNDOOXOjR-0qJOGyVjeA8StRnO19AkKA0CPKZPXvCw&dib_tag=se&keywords=Vision+Language+Models+by+Merve+Noyan%2C+Andr%C3%A9s+Marafioti%2C+Miquel+Farr%C3%A9%2C+Orr+Zohar&nsdOptOutParam=true&qid=1795970005&sprefix=vision+language+models+by+merve+noyan%2C+andr%C3%A9s+marafioti%2C+miquel+farr%C3%A9%2C+orr+zohar%2Caps%2C181&sr=8-1)
 * [Transformers for Vision Book by ](https://github.com/VizuaraAI/Transformers-for-vision-BOOK)
 
 ***
