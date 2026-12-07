@@ -21,6 +21,7 @@
 * [LLM Customization and Fine-Tuning Adaptation, distillation, and alignment - Dec 2026](https://www.manning.com/books/llm-customization-and-fine-tuning)
 * ~~[Hands-On Large Language Models: Language Understanding and Generation 1st Edition (October 2024)](https://www.amazon.com/Hands-Large-Language-Models-Understanding/dp/1098150961)~~
 * ~~[Book - Rearchitecting LLMs - Structural techniques for efficient models by Pere Martra (Fall 2026)](https://www.manning.com/books/rearchitecting-llms)~~
+* [Self-Hosting LLMs at Scale Deploying and serving models with vLLM and Kubernetes - Summer 2027](https://www.manning.com/books/self-hosting-llms-at-scale?continue)
 
 ***
 
