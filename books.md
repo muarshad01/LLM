@@ -33,7 +33,7 @@
 *** 
 
 #### The Ultra-Scale Playbook
-* [The Ultra-Scale Playbook: Training LLMs on GPU Clusters -  (2025)](https://huggingface.co/nanotron)
+* [The Ultra-Scale Playbook: Training LLMs on GPU Clusters -  (2025)](https://huggingface.co/nanotron)  | :white_check_mark: |
 
 ***
 
