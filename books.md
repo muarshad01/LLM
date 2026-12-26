@@ -37,6 +37,10 @@
 
 ***
 
+#### [Crack Any Codebase with AI Code is free, understanding is not -- Spring 2027](https://www.manning.com/books/crack-any-codebase-with-ai)
+
+***
+
 #### Performance Engineering
 * [AI Systems Performance Engineering: Optimizing Model Training and Inference Workloads with GPUs, CUDA, and PyTorch - Ist Edition -  by Chris Fregly - (Dec 2025)](https://www.amazon.com/Systems-Performance-Engineering-Optimizing-Inference/dp/B0F47689K8)
 
