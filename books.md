@@ -141,6 +141,15 @@ Text-to-Image Generator
 5. AI Agents: The Definite Guide
 ***
 
+#### Agents
+* [An Illustrated Guide to AI Agents: Concepts and Code for Building Agents with LLMs, Tools, and Memory
+by Maarten Grootendorst (Author), Jay Alammar (Author)  Format: Paperback](https://www.amazon.com/dp/B0GTYL2QSJ?lv=shuf&channelId=-1&plpRedirect=mhFallback&th=1)
+
+***
+
+
+
+
 
 
 
