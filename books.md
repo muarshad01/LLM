@@ -83,6 +83,12 @@ by Wen-mei W. Hwu (Feb 2026)](https://www.amazon.com/Programming-Massively-Paral
 
 ***
 
+#### Agents
+* [An Illustrated Guide to AI Agents: Concepts and Code for Building Agents with LLMs, Tools, and Memory
+by Maarten Grootendorst (Author), Jay Alammar (Author)  Format: Paperback](https://www.amazon.com/dp/B0GTYL2QSJ?lv=shuf&channelId=-1&plpRedirect=mhFallback&th=1)
+
+***
+
 #### MCP
 * [Build a Multi-Agent System (from Scratch) With MCP and A2A (Summer 2026 (estimated))](https://www.manning.com/books/build-a-multi-agent-system-from-scratch)
 
@@ -141,11 +147,7 @@ Text-to-Image Generator
 5. AI Agents: The Definite Guide
 ***
 
-#### Agents
-* [An Illustrated Guide to AI Agents: Concepts and Code for Building Agents with LLMs, Tools, and Memory
-by Maarten Grootendorst (Author), Jay Alammar (Author)  Format: Paperback](https://www.amazon.com/dp/B0GTYL2QSJ?lv=shuf&channelId=-1&plpRedirect=mhFallback&th=1)
 
-***
 
 
 
