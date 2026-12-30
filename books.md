@@ -9,6 +9,14 @@
 
 ***
 
+#### Distributed AI
+* [Distributed AI Systems: A practical guide to building scalable training, inference, and serving systems for production AI - June 2026](https://www.amazon.com/dp/1807301710?lv=shuf&channelId=500&plpRedirect=mhFallback)
+  * [Git Code](https://github.com/PacktPublishing/Distributed-AI-Systems)
+* ~~[AI Workload Optimization with GPUs, CUDA, and PyTorch: A Practical Guide to Faster Training, Lower Inference Latency, Better Throughput, and Scalable Deployment by Steven J. Maranto (Author) - June 2026](https://www.amazon.com/dp/B0H56TR2K5?lv=shuf&channelId=500&plpRedirect=mhFallback)~~
+* ~~[AI Performance Engineering with PyTorch : A Practical Guide to GPUs, CUDA, Memory, and Distributed Systems]()~~
+
+***
+
 #### Kubernetes & LLM
 * [Self-Hosting LLMs at Scale Deploying and serving models with vLLM and Kubernetes - Summer 2027](https://www.manning.com/books/self-hosting-llms-at-scale?continue)
 
@@ -34,12 +42,6 @@
 
 ***
 
-#### Deep Learning
-* [Book - Deep Learning with Python, Third Edition -- Francois Chollet (Nov 2025)](https://www.amazon.com/Learning-Python-Third-Francois-Chollet/dp/1633436586/ref=sr_1_1?crid=2KEJ41ZSYQDRH&dib=eyJ2IjoiMSJ9.3gmenwdh98gYeTmQMPJIFj-7tGliPYqNCpuiFB-3YQ-_-jBcihed0BZXZxB2C07JeFG0CJ2OS4jnnMtJvK9xOrS5-CMUUXmU6lYOcBhy5BJqOXCFjE2hpDgSVDXVWivvKiWuD7LpjACNTzwPg-5lLNWk_eiR89lGR9jhkvWI-c7hC51IrrddqiseSoedcOx5BPR6zXIfGVo_24vuV6ZAX8rrlaJVvBbLYyIEh-BWui0.WAYmmA7ycnfvqKsblRhDpyjDd40QVW6cUDzO_mQaGl8&dib_tag=se&keywords=deep+learning+with+python&qid=1769400483&sprefix=%2Caps%2C114&sr=8-1)
-* [Deep Learning with PyTorch, Second Edition: Training and applying deep learning and generative AI models 2nd Edition (March 2026)](https://www.amazon.com/Deep-Learning-PyTorch-Second-generative/dp/1633438856/ref=sr_1_1?crid=MRN4Y4YT6ZOH&dib=eyJ2IjoiMSJ9.0XImz4DyBj8VwHNshf51tysK6S6a7aKEwwAcBbWQ6SSFIe9uW3RXfdNsx4bi6T9fpojDLrj0Y0zXQYcum4rNURZXlYGFXaJxhyXxyRMHzzTu-d_fH5HzVVmu4G3zznGZwmDEbu4S2JeK2EzMDDKyeIXm0aTL7eSs6X_mbwl5qdk_fkoURZg5uZJDgvnO7HzJjeXEvF55gW6OnyHcUfwSMvE1WToB_sAuBwqjT7xunkA.GqXkr3I-4TV6dDMma-cDqYTkjDQBSC3EiBY4sclbvYg&dib_tag=se&keywords=eli+stevens&qid=1772860293&s=books&sprefix=eli+stevens%2Cstripbooks%2C92&sr=1-1) -- Creator of PyTorch
-
-***
-
 #### CUDA Programming
 * [CUDA for LLMs Building fast transformer kernels by Elliot Arledge - Oct 2026](https://www.manning.com/books/cuda-for-llms)
   * [Elliot Arledge Books](https://elliotarledge.com/books)
@@ -56,15 +58,6 @@ by Wen-mei W. Hwu (Feb 2026)](https://www.amazon.com/Programming-Massively-Paral
 
 ***
 
-#### Distributed AI
-* [Distributed AI Systems: A practical guide to building scalable training, inference, and serving systems for production AI - June 2026](https://www.amazon.com/dp/1807301710?lv=shuf&channelId=500&plpRedirect=mhFallback)
-  * [Git Code](https://github.com/PacktPublishing/Distributed-AI-Systems)
-* [AI Workload Optimization with GPUs, CUDA, and PyTorch: A Practical Guide to Faster Training, Lower Inference Latency, Better Throughput, and Scalable Deployment by Steven J. Maranto (Author) - June 2026](https://www.amazon.com/dp/B0H56TR2K5?lv=shuf&channelId=500&plpRedirect=mhFallback)
-* ~~[AI Performance Engineering with PyTorch : A Practical Guide to GPUs, CUDA, Memory, and Distributed Systems]()~~
-* ~~[The GPU Performance Engineering Field Manual : Diagnose and Fix Slow, Costly AI Training and Inference with CUDA, PyTorch, and vLLM]()~~
-
-***
-
 #### Agents
 * [An Illustrated Guide to AI Agents: Concepts and Code for Building Agents with LLMs, Tools, and Memory
 by Maarten Grootendorst (Author), Jay Alammar (Author)  Format: Paperback](https://www.amazon.com/dp/B0GTYL2QSJ?lv=shuf&channelId=-1&plpRedirect=mhFallback&th=1)
@@ -76,6 +69,12 @@ by Maarten Grootendorst (Author), Jay Alammar (Author)  Format: Paperback](https
 ***
 
 #### [NVIDIA: Open Source Ecosystem](https://www.oreilly.com/library/view/nvidia-open-source/0642572433864/)
+
+***
+
+#### Deep Learning
+* [Book - Deep Learning with Python, Third Edition -- Francois Chollet (Nov 2025)](https://www.amazon.com/Learning-Python-Third-Francois-Chollet/dp/1633436586/ref=sr_1_1?crid=2KEJ41ZSYQDRH&dib=eyJ2IjoiMSJ9.3gmenwdh98gYeTmQMPJIFj-7tGliPYqNCpuiFB-3YQ-_-jBcihed0BZXZxB2C07JeFG0CJ2OS4jnnMtJvK9xOrS5-CMUUXmU6lYOcBhy5BJqOXCFjE2hpDgSVDXVWivvKiWuD7LpjACNTzwPg-5lLNWk_eiR89lGR9jhkvWI-c7hC51IrrddqiseSoedcOx5BPR6zXIfGVo_24vuV6ZAX8rrlaJVvBbLYyIEh-BWui0.WAYmmA7ycnfvqKsblRhDpyjDd40QVW6cUDzO_mQaGl8&dib_tag=se&keywords=deep+learning+with+python&qid=1769400483&sprefix=%2Caps%2C114&sr=8-1)
+* [Deep Learning with PyTorch, Second Edition: Training and applying deep learning and generative AI models 2nd Edition (March 2026)](https://www.amazon.com/Deep-Learning-PyTorch-Second-generative/dp/1633438856/ref=sr_1_1?crid=MRN4Y4YT6ZOH&dib=eyJ2IjoiMSJ9.0XImz4DyBj8VwHNshf51tysK6S6a7aKEwwAcBbWQ6SSFIe9uW3RXfdNsx4bi6T9fpojDLrj0Y0zXQYcum4rNURZXlYGFXaJxhyXxyRMHzzTu-d_fH5HzVVmu4G3zznGZwmDEbu4S2JeK2EzMDDKyeIXm0aTL7eSs6X_mbwl5qdk_fkoURZg5uZJDgvnO7HzJjeXEvF55gW6OnyHcUfwSMvE1WToB_sAuBwqjT7xunkA.GqXkr3I-4TV6dDMma-cDqYTkjDQBSC3EiBY4sclbvYg&dib_tag=se&keywords=eli+stevens&qid=1772860293&s=books&sprefix=eli+stevens%2Cstripbooks%2C92&sr=1-1) -- Creator of PyTorch
 
 ***
 
