@@ -8,8 +8,6 @@
 | Distributed | [The Ultra-Scale Playbook: Training LLMs on GPU Clusters -  (2025)](https://huggingface.co/nanotron)  | :white_check_mark: |
 | Distributed | - [Distributed AI Systems: A practical guide to building scalable training, inference, and serving systems for production AI - June 2026](https://www.amazon.com/dp/1807301710?lv=shuf&channelId=500&plpRedirect=mhFallback) <br> - [Git Code](https://github.com/PacktPublishing/Distributed-AI-Systems)||
   
-* ~~[AI Workload Optimization with GPUs, CUDA, and PyTorch: A Practical Guide to Faster Training, Lower Inference Latency, Better Throughput, and Scalable Deployment by Steven J. Maranto (Author) - June 2026](https://www.amazon.com/dp/B0H56TR2K5?lv=shuf&channelId=500&plpRedirect=mhFallback)~~
-* ~~[AI Performance Engineering with PyTorch : A Practical Guide to GPUs, CUDA, Memory, and Distributed Systems]()~~
 
 ***
 
