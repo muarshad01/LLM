@@ -22,6 +22,13 @@
 * ~~[Hands-On Large Language Models: Language Understanding and Generation 1st Edition (October 2024)](https://www.amazon.com/Hands-Large-Language-Models-Understanding/dp/1098150961)~~
 * ~~[Book - Rearchitecting LLMs - Structural techniques for efficient models by Pere Martra (Fall 2026)](https://www.manning.com/books/rearchitecting-llms)~~
 
+***
+
+#### The Ultra-Scale Playbook
+* [The Ultra-Scale Playbook: Training LLMs on GPU Clusters -  (2025)](https://huggingface.co/nanotron)  | :white_check_mark: |
+
+***
+
 #### Kubernetes & LLM
 * [Self-Hosting LLMs at Scale Deploying and serving models with vLLM and Kubernetes - Summer 2027](https://www.manning.com/books/self-hosting-llms-at-scale?continue)
 
@@ -31,11 +38,6 @@
 * [Domain-Specific Small Language Models: Efficient AI for local deployment by Guglielmo Iozzia - May 2026](https://www.amazon.com/Domain-Specific-Language-Models-Guglielmo-Iozzia/dp/1633436705?psc=1&pd_rd_w=T5aaD&content-id=amzn1.sym.7154b216-2f41-4765-8779-9a282bdc557c&pf_rd_p=7154b216-2f41-4765-8779-9a282bdc557c&pf_rd_r=R89DFQYKE6PFM089TV6C&pd_rd_wg=qFoBH&pd_rd_r=515d0aef-b070-481d-ab89-02bcbb2ae48f&ref_=sspa_dk_detail_sbb_img_0&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM=)
 
 *** 
-
-#### The Ultra-Scale Playbook
-* [The Ultra-Scale Playbook: Training LLMs on GPU Clusters -  (2025)](https://huggingface.co/nanotron)  | :white_check_mark: |
-
-***
 
 #### [Crack Any Codebase with AI Code is free, understanding is not -- Spring 2027](https://www.manning.com/books/crack-any-codebase-with-ai)
 
