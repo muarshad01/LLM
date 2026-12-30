@@ -6,12 +6,8 @@
 | LLM | [Build a Large Language Model (From Scratch) by Sebastian Raschka - October 2024](https://www.amazon.com/Build-Large-Language-Model-Scratch/dp/1633437167/ref=sr_1_1?adgrpid=186568885419&dib=eyJ2IjoiMSJ9.4aksU58BPWhOPrzkY0x_-vygt-ueYbeZO3NZCcItOJhwUkUI29dKBu191StjAX_6kFIlMZDQaXqiikWYV4yCxJyCN-1fORiR8HXdYk1pnOy5pMuFLCLhD5oeLTs9Ckz_Gnoe1ZnkxkuYsSetETUZjciRj-PrGLoJVEoGdjR8eqwYDRrYz3VpxBUSY6KP-X8vtpcM45C3qypNE1aMCVFd5L0U8ZmbFp0Tl28wzFU-cxg.P3ksogW4khJ39syyd4KIpkFJva8xg6NeQUZtKnKBgbM&dib_tag=se&hvadid=779542975090&hvdev=c&hvexpln=0&hvlocphy=9008257&hvnetw=g&hvocijid=12364010510054860427--&hvqmt=b&hvrand=12364010510054860427&hvtargid=kwd-2192499717731&hydadcr=16405_13751106_11567&keywords=build+an+llm+from+scratch&mcid=c7100230a49531d7af7d4236df7c0991&qid=1767193721&sr=8-1) | :white_check_mark: |
 | LLM | [LLM Customization and Fine-Tuning Adaptation, distillation, and alignment - Dec 2026](https://www.manning.com/books/llm-customization-and-fine-tuning) ||
 | Parallel | [The Ultra-Scale Playbook: Training LLMs on GPU Clusters -  (2025)](https://huggingface.co/nanotron)  | :white_check_mark: |
-
-***
-
-#### Distributed AI
-* [Distributed AI Systems: A practical guide to building scalable training, inference, and serving systems for production AI - June 2026](https://www.amazon.com/dp/1807301710?lv=shuf&channelId=500&plpRedirect=mhFallback)
-  * [Git Code](https://github.com/PacktPublishing/Distributed-AI-Systems)
+| Distributed | - [Distributed AI Systems: A practical guide to building scalable training, inference, and serving systems for production AI - June 2026](https://www.amazon.com/dp/1807301710?lv=shuf&channelId=500&plpRedirect=mhFallback) <br> - [Git Code](https://github.com/PacktPublishing/Distributed-AI-Systems)||
+  
 * ~~[AI Workload Optimization with GPUs, CUDA, and PyTorch: A Practical Guide to Faster Training, Lower Inference Latency, Better Throughput, and Scalable Deployment by Steven J. Maranto (Author) - June 2026](https://www.amazon.com/dp/B0H56TR2K5?lv=shuf&channelId=500&plpRedirect=mhFallback)~~
 * ~~[AI Performance Engineering with PyTorch : A Practical Guide to GPUs, CUDA, Memory, and Distributed Systems]()~~
 
