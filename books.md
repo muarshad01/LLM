@@ -17,6 +17,18 @@
 
 ***
 
+#### CUDA Programming
+* [CUDA for LLMs Building fast transformer kernels by Elliot Arledge - Oct 2026](https://www.manning.com/books/cuda-for-llms)
+  * [Elliot Arledge Books](https://elliotarledge.com/books)
+* [GPU Programming with CUDA For Beginners: A Practical Guide to CUDA Programming, GPU Kernels, Memory Management, and Parallel Computing (CUDA Programming Series)
+by Alvin Marsh (Author)  Format: Paperback](https://www.amazon.com/GPU-Programming-CUDA-Beginners-Management/dp/B0HHSP3KSD/ref=sr_1_3?crid=25Y4U52G20TBU&dib=eyJ2IjoiMSJ9.Hux7EniYxKxc2JUoE6U9l0-KiVh41N9hFu66X7bLuviqOdVSUxMrjBDTwcN-TrdvQ8XVDqsgnLdTFfhRuGPJdfGuf6-Czg0k5PEV5ujmkdaJcqcoPMqpmBFSz1hWGSxUEmb4Hs6V07Ct4qQzmBXkSR0kSEyebtNOC4lF270M7O04oU06L1KllgbBAPPNJhvoRRUJLHSxzv6KzqIVxfeqax-LGnu1fLjoVxerawdFKuQ.0GnZnWHiqTbSj7RUPxUBGVjF8tYPEtY_DXwusCW6PEA&dib_tag=se&keywords=CUDA+for+LLMs+Building+fast+transformer+kernels&qid=1795366128&sprefix=cuda+for+llms+building+fast+transformer+kernels%2Caps%2C84&sr=8-3)
+
+***
+
+#### Triton
+* [GPU Programming with Triton Accelerate AI training and inference (Spring 2027)](https://www.manning.com/books/gpu-programming-with-triton)
+
+***
 #### Kubernetes & LLM
 * [Self-Hosting LLMs at Scale Deploying and serving models with vLLM and Kubernetes - Summer 2027](https://www.manning.com/books/self-hosting-llms-at-scale?continue)
 
@@ -39,22 +51,6 @@
 #### Inference
 * [Inference Engineering - Philip Kiely](https://www.baseten.co/inference-engineering/)
   * [Philip Kiely](https://philipkiely.com/) -  has excellent blogs on how to write books!
-
-***
-
-#### CUDA Programming
-* [CUDA for LLMs Building fast transformer kernels by Elliot Arledge - Oct 2026](https://www.manning.com/books/cuda-for-llms)
-  * [Elliot Arledge Books](https://elliotarledge.com/books)
-* [GPU Programming with CUDA For Beginners: A Practical Guide to CUDA Programming, GPU Kernels, Memory Management, and Parallel Computing (CUDA Programming Series)
-by Alvin Marsh (Author)  Format: Paperback](https://www.amazon.com/GPU-Programming-CUDA-Beginners-Management/dp/B0HHSP3KSD/ref=sr_1_3?crid=25Y4U52G20TBU&dib=eyJ2IjoiMSJ9.Hux7EniYxKxc2JUoE6U9l0-KiVh41N9hFu66X7bLuviqOdVSUxMrjBDTwcN-TrdvQ8XVDqsgnLdTFfhRuGPJdfGuf6-Czg0k5PEV5ujmkdaJcqcoPMqpmBFSz1hWGSxUEmb4Hs6V07Ct4qQzmBXkSR0kSEyebtNOC4lF270M7O04oU06L1KllgbBAPPNJhvoRRUJLHSxzv6KzqIVxfeqax-LGnu1fLjoVxerawdFKuQ.0GnZnWHiqTbSj7RUPxUBGVjF8tYPEtY_DXwusCW6PEA&dib_tag=se&keywords=CUDA+for+LLMs+Building+fast+transformer+kernels&qid=1795366128&sprefix=cuda+for+llms+building+fast+transformer+kernels%2Caps%2C84&sr=8-3)
-***
-
-#### Triton
-* [GPU Programming with Triton Accelerate AI training and inference (Spring 2027)](https://www.manning.com/books/gpu-programming-with-triton)
-* ~~[CUDA for Deep Learning (Summer 2026 (estimated)) by Elliot Arledge](https://www.manning.com/books/cuda-for-deep-learning)~~
-* ~~[Programming Massively Parallel Processors: A Hands-on Approach  - 5th Edition - 
-by Wen-mei W. Hwu (Feb 2026)](https://www.amazon.com/Programming-Massively-Parallel-Processors-Hands-ebook/dp/B0DRCSRMXC/ref=sr_1_1?crid=1ZS8454DWKKVG&dib=eyJ2IjoiMSJ9.2VCbQm6MeEUckmWch6gbrwNuLxH8zxnMh8le-5abEVlrQ3eozHMVN1CaHy2aeEeezEGWbFAW93ulMPlV3EQnSucVnQv3_AEsYQVa9lMs3CMj5HOUWONGfbjRPkqjO64FgRSFJq8YdP8HSJU8spwy9s_l3q_PIX74iXUZvHVSmiHMiXlCDgIfqfZig6vpDY99WQOdcZa1lKd8VoQVDCBVGteWLD1Pywl9P2pch7XS58U.C5HvrEBCNcAfr4Q-mfrZMBu4MfFx5gEWwU1ac0phpxI&dib_tag=se&keywords=Programming+Massively+Parallel+Processors%3A+A+Hands-on+Approach+5th+Edition&nsdOptOutParam=true&qid=1775451331&s=books&sprefix=programming+massively+parallel+processors+a+hands-on+approach+5th+edition%2Cstripbooks%2C126&sr=1-1)~~
-* ~~[Grokking Parallel Programming With Examples in CUDA](https://www.manning.com/books/grokking-parallel-programming?utm_campaign=12191138-Daily%20mailer&utm_medium=email&_hsenc=p2ANqtz-8KQ-CD_RGfR0AcP6k4wXaJrN2lPzLJ2k5eDc8uF_vsVAXNkVHIIf8uWFBc4HstEM517QcJdBP0weHKabc4AHWczW5-GMhS3W19-OU5YZhDFbYRMYE&_hsmi=438406765&utm_content=438406765&utm_source=hs_automation)~~
 
 ***
 
