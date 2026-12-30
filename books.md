@@ -1,11 +1,3 @@
-#### [Mastering PTX and SASS: Low-Level GPU Programming for NVIDIA Architectures (GPU Expert Engineering: Mastering Design, Programming, and Optimization](https://www.amazon.com/Mastering-PTX-SASS-Architectures-Optimization/dp/B0H7S4LZRH/ref=sr_1_1?keywords=9798185830765&linkCode=qs&qid=1793885452&s=books&sr=1-1#averageCustomerReviewsAnchor) -- TODO
-
-***
-
-#### [NVIDIA: Open Source Ecosystem](https://www.oreilly.com/library/view/nvidia-open-source/0642572433864/)
-
-***
-
 #### Reasoning
 * [Book - Build a Reasoning Model (From Scratch) by Sebastian Raschka - Aug 2026](https://www.amazon.com/Build-Reasoning-Scratch-Sebastian-Raschka/dp/1633434672/ref=books_amazonstores_desktop_mfs_aufs_ap_sc_dsk_0?_encoding=UTF8&pd_rd_w=zMkKG&content-id=amzn1.sym.6d92b4c0-97d6-4063-b66e-20890dfbd616&pf_rd_p=6d92b4c0-97d6-4063-b66e-20890dfbd616&pf_rd_r=134-4549822-7099125&pd_rd_wg=B5Q4A&pd_rd_r=2a487d40-aa7b-4d23-bc7c-39bc39664b9a) | :white_check_mark: |
 
@@ -88,6 +80,14 @@ by Wen-mei W. Hwu (Feb 2026)](https://www.amazon.com/Programming-Massively-Paral
 #### Agents
 * [An Illustrated Guide to AI Agents: Concepts and Code for Building Agents with LLMs, Tools, and Memory
 by Maarten Grootendorst (Author), Jay Alammar (Author)  Format: Paperback](https://www.amazon.com/dp/B0GTYL2QSJ?lv=shuf&channelId=-1&plpRedirect=mhFallback&th=1)
+
+***
+
+#### [Mastering PTX and SASS: Low-Level GPU Programming for NVIDIA Architectures (GPU Expert Engineering: Mastering Design, Programming, and Optimization](https://www.amazon.com/Mastering-PTX-SASS-Architectures-Optimization/dp/B0H7S4LZRH/ref=sr_1_1?keywords=9798185830765&linkCode=qs&qid=1793885452&s=books&sr=1-1#averageCustomerReviewsAnchor) -- TODO
+
+***
+
+#### [NVIDIA: Open Source Ecosystem](https://www.oreilly.com/library/view/nvidia-open-source/0642572433864/)
 
 ***
 
