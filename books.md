@@ -7,13 +7,7 @@
 | LLM | [LLM Customization and Fine-Tuning Adaptation, distillation, and alignment - Dec 2026](https://www.manning.com/books/llm-customization-and-fine-tuning) ||
 | Distributed | [The Ultra-Scale Playbook: Training LLMs on GPU Clusters -  (2025)](https://huggingface.co/nanotron)  | :white_check_mark: |
 | Distributed | - [Distributed AI Systems: A practical guide to building scalable training, inference, and serving systems for production AI - June 2026](https://www.amazon.com/dp/1807301710?lv=shuf&channelId=500&plpRedirect=mhFallback) <br> - [Git Code](https://github.com/PacktPublishing/Distributed-AI-Systems)||
-  
-
-***
-
-#### CUDA Programming
-* [CUDA for LLMs Building fast transformer kernels by Elliot Arledge - Oct 2026](https://www.manning.com/books/cuda-for-llms)
-  * [Elliot Arledge Books](https://elliotarledge.com/books)
+| CUDA Programming | -[CUDA for LLMs Building fast transformer kernels by Elliot Arledge - Oct 2026](https://www.manning.com/books/cuda-for-llms) <br> -[Elliot Arledge Books](https://elliotarledge.com/books) ||
 * [GPU Programming with CUDA For Beginners: A Practical Guide to CUDA Programming, GPU Kernels, Memory Management, and Parallel Computing (CUDA Programming Series)
 by Alvin Marsh (Author)  Format: Paperback](https://www.amazon.com/GPU-Programming-CUDA-Beginners-Management/dp/B0HHSP3KSD/ref=sr_1_3?crid=25Y4U52G20TBU&dib=eyJ2IjoiMSJ9.Hux7EniYxKxc2JUoE6U9l0-KiVh41N9hFu66X7bLuviqOdVSUxMrjBDTwcN-TrdvQ8XVDqsgnLdTFfhRuGPJdfGuf6-Czg0k5PEV5ujmkdaJcqcoPMqpmBFSz1hWGSxUEmb4Hs6V07Ct4qQzmBXkSR0kSEyebtNOC4lF270M7O04oU06L1KllgbBAPPNJhvoRRUJLHSxzv6KzqIVxfeqax-LGnu1fLjoVxerawdFKuQ.0GnZnWHiqTbSj7RUPxUBGVjF8tYPEtY_DXwusCW6PEA&dib_tag=se&keywords=CUDA+for+LLMs+Building+fast+transformer+kernels&qid=1795366128&sprefix=cuda+for+llms+building+fast+transformer+kernels%2Caps%2C84&sr=8-3)
 
